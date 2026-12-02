@@ -2,6 +2,9 @@
 
 ##  **Power BI | People Analytics | HR Data Modelling | DAX | Power Query**
 
+Available at: https://app.powerbi.com/view?r=eyJrIjoiOWVmY2VhMGEtODBhZC00M2IxLTg2ZTQtM2NhYmZhMzdhZTI2IiwidCI6ImRiYTk0ZGE4LTUyMmYtNDZjNC04OWUyLWNlOGNkNzJiYmYyMyIsImMiOjl9
+
+
 An interactive HR analytics project developed as part of the CEGID Data Analytics training programme, within the Power BI module.
 
 The project simulates a business scenario in which a newly appointed HR manager needs to understand the organisation, investigate employee attrition and assess workforce happiness. 
@@ -83,7 +86,7 @@ The report is intended for learning and analytical demonstration, not as a produ
 
 
 Power BI & Data Analytics Portfolio Project
-Available at: https://app.powerbi.com/view?r=eyJrIjoiOWVmY2VhMGEtODBhZC00M2IxLTg2ZTQtM2NhYmZhMzdhZTI2IiwidCI6ImRiYTk0ZGE4LTUyMmYtNDZjNC04OWUyLWNlOGNkNzJiYmYyMyIsImMiOjl9
+
 
 
 <img width="1330" height="746" alt="image" src="https://github.com/user-attachments/assets/4c16a8e3-c92f-4938-87b0-a5de077f3e1d" />
