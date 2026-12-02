@@ -89,3 +89,6 @@ Power BI & Data Analytics Portfolio Project
 <img width="1330" height="746" alt="image" src="https://github.com/user-attachments/assets/a310451d-157c-4cf5-b661-5f6b2dda03e9" />
 <img width="1328" height="739" alt="image" src="https://github.com/user-attachments/assets/04b7779d-72b3-4ded-a34b-65b42a4e8f1b" />
 
+Available at: https://app.powerbi.com/view?r=eyJrIjoiOWVmY2VhMGEtODBhZC00M2IxLTg2ZTQtM2NhYmZhMzdhZTI2IiwidCI6ImRiYTk0ZGE4LTUyMmYtNDZjNC04OWUyLWNlOGNkNzJiYmYyMyIsImMiOjl9
+
+
