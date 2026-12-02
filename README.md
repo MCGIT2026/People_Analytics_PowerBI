@@ -83,6 +83,8 @@ The report is intended for learning and analytical demonstration, not as a produ
 
 
 Power BI & Data Analytics Portfolio Project
+Available at: https://app.powerbi.com/view?r=eyJrIjoiOWVmY2VhMGEtODBhZC00M2IxLTg2ZTQtM2NhYmZhMzdhZTI2IiwidCI6ImRiYTk0ZGE4LTUyMmYtNDZjNC04OWUyLWNlOGNkNzJiYmYyMyIsImMiOjl9
+
 
 <img width="1330" height="746" alt="image" src="https://github.com/user-attachments/assets/4c16a8e3-c92f-4938-87b0-a5de077f3e1d" />
 <img width="1329" height="741" alt="image" src="https://github.com/user-attachments/assets/28d19133-e4f3-4e02-a223-993d1daf8c67" />
@@ -91,6 +93,5 @@ Power BI & Data Analytics Portfolio Project
 
 
 
-Available at: https://app.powerbi.com/view?r=eyJrIjoiOWVmY2VhMGEtODBhZC00M2IxLTg2ZTQtM2NhYmZhMzdhZTI2IiwidCI6ImRiYTk0ZGE4LTUyMmYtNDZjNC04OWUyLWNlOGNkNzJiYmYyMyIsImMiOjl9
 
 
